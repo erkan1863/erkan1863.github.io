@@ -1,14 +1,83 @@
 ---
-layout: archive
-title: "Portfolio"
+layout: site
+title: "Projects"
 permalink: /portfolio/
-author_profile: true
+nav: projects
+description: "Research projects by Erkan Bayram."
 ---
+  <div class="page-head"><h1>Projects</h1></div>
 
-{% include base_path %}
+  <section id="reasoning" class="project">
+    <svg viewBox="0 0 300 220" role="img" aria-label="TRACK pipeline: time series to encoder to small language model, which calls tools and writes a diagnostic report" style="width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;font:13px Inter,system-ui,sans-serif">
+      <g fill="#e2f0ee" stroke="#0b6e6e">
+        <rect x="15" y="20" width="115" height="44" rx="8"/>
+        <rect x="170" y="20" width="115" height="44" rx="8"/>
+        <rect x="170" y="94" width="115" height="44" rx="8"/>
+        <rect x="15" y="94" width="115" height="44" rx="8"/>
+        <rect x="170" y="168" width="115" height="36" rx="8"/>
+      </g>
+      <g fill="#17202a" text-anchor="middle">
+        <text x="72" y="47">Time series</text>
+        <text x="227" y="47">Encoder</text>
+        <text x="227" y="113">Small language</text><text x="227" y="129">model</text>
+        <text x="72" y="121">Tools</text>
+        <text x="227" y="191">Diagnostic report</text>
+      </g>
+      <g stroke="#0b6e6e" stroke-width="2" fill="none">
+        <path d="M130 42H166M227 64V90M170 116H134M227 138V164"/>
+        <path d="M160 37l7 5-7 5M222 84l5 7 5-7M141 111l-7 5 7 5M163 111l7 5-7 5M222 158l5 7 5-7"/>
+      </g>
+    </svg>
+    <div>
+      <h2>Time series reasoning</h2>
+      <p>TRACK combines a time series encoder with a small language model to diagnose faults in power management systems. It writes structured, physics-grounded reports, calls tools for exact calculations, and runs on-device so sensor data stays local.</p>
+      <ul>
+        <li><a href="https://arxiv.org/abs/2611.21178">TRACK: Tool-Augmented Reasoning over Time Series for Fault Diagnosis in Power Management System</a></li>
+        <li>Over 95% fault-category accuracy on a 15-class simulated multi-load benchmark, compared with 58% for the best encoder-probing baseline.</li>
+      </ul>
+    </div>
+  </section>
 
+  <section id="control" class="project">
+    <img src="/images/flow_single_control.png" alt="Flow of points under a single control">
+    <div>
+      <h2>Control theory for learning</h2>
+      <p>A deep network with many layers can be modeled as a controlled differential equation whose control acts as the network parameters. Tuning without Forgetting (TwF) updates that control on new samples while keeping the end points of previously learned samples fixed.</p>
+      <ul>
+        <li><a href="https://arxiv.org/abs/2404.11013">Control theoretic approach to fine-tuning and transfer learning</a></li>
+        <li><a href="https://arxiv.org/abs/2509.03474">Geometric foundations of TwF</a>: the mapping-preserving controls form a Banach submanifold.</li>
+        <li><a href="https://ieeexplore.ieee.org/abstract/document/11312973">Control disturbance rejection in neural ODEs</a> via a minimax formulation.</li>
+      </ul>
+      <a href="/portfolio/0_twf/">Project details →</a>
+    </div>
+  </section>
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
+  <section id="gossip" class="project">
+    <img src="/images/system_model_Erkan.png" alt="Gossip network system model">
+    <div>
+      <h2>Communication and learning on gossip networks</h2>
+      <p>How decentralized agents reach consensus, how fresh their information stays, and how they can learn together without exposing private data.</p>
+      <ul>
+        <li><a href="https://arxiv.org/abs/2609.14778">Privacy preserving gossip learning</a></li>
+        <li><a href="https://arxiv.org/abs/2311.04455">Vector-valued gossip over w-holonomic networks</a></li>
+        <li><a href="https://www.sciencedirect.com/science/article/pii/S2405896325003957">Constructing stochastic matrices for weighted averaging</a></li>
+        <li>Age of information for <a href="https://ieeexplore.ieee.org/document/10942930">k-out-of-n systems</a> and <a href="https://ieeexplore.ieee.org/document/11106450">coded updates</a></li>
+      </ul>
+      <a href="/portfolio/2_gossip/">Project details →</a>
+    </div>
+  </section>
 
+  <section id="semg" class="project">
+    <img src="/images/framework.png" alt="sEMG processing framework">
+    <div>
+      <h2>Injury prevention via sEMG</h2>
+      <p>Analysis of surface electromyography from professional athletes, carried out over three years as a machine learning consultant at <a href="https://www.neurocess.co/">Neurocess</a>.</p>
+      <ul>
+        <li><a href="https://ieeexplore.ieee.org/abstract/document/10375923">Attention-enhanced frequency-split convolution (COZDAL)</a></li>
+        <li><a href="https://ieeexplore.ieee.org/document/10542637">Motion-induced artefact cancellation</a></li>
+        <li><a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.22577374.v1">Few-shot motion classification</a></li>
+        <li>Presented at the Isokinetic Conference 2023 in London.</li>
+      </ul>
+      <a href="/portfolio/1_neuro/">Project details →</a>
+    </div>
+  </section>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {% include base_path %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="alternate" type="application/atom+xml" href="{{ base_path }}/feed.xml" title="{{ site.title }} Feed">
+  <link rel="shortcut icon" href="{{ '/images/favicon.ico' | relative_url }}">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/site/style.css' | relative_url }}">
+  <script src="{{ '/assets/site/site.js' | relative_url }}"></script>
+  {% include analytics.html %}
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.name }}</a>
+  <nav>
+    <a href="{{ '/' | relative_url }}"{% if page.nav == "home" %} aria-current="page"{% endif %}>Home</a>
+    <a href="{{ '/publications/' | relative_url }}"{% if page.nav == "publications" %} aria-current="page"{% endif %}>Publications</a>
+    <a href="{{ '/portfolio/' | relative_url }}"{% if page.nav == "projects" %} aria-current="page"{% endif %}>Projects</a>
+    <a href="{{ '/experiences/' | relative_url }}"{% if page.nav == "experience" %} aria-current="page"{% endif %}>Experience</a>
+    <a href="{{ '/files/CV_ErkanBayram_CV_0925.pdf' | relative_url }}">CV</a>
+    <button class="theme" type="button">Light / Dark</button>
+  </nav>
+</div></header>
+
+<main class="wrap">
+{{ content }}
+</main>
+
+<footer><div class="wrap">© {{ site.time | date: "%Y" }} {{ site.name }}</div></footer>
+</body>
+</html>

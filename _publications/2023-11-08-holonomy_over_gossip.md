@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/2023-11-08-holonomy_over_gossip
 # excerpt: ''
 date: 2023-11-08
-venue: '(under review)'
+venue: 'Automatica, vol. 195, 2027'
 # paperurl: 'http://erkan1863.github.io/files/Vector-Valued Gossip over w-Holonomic Network.pdf'
 paperurl: https://arxiv.org/abs/2311.04455
 citation: 'Vector-Valued Gossip over $w$-Holonomic Networks E. Bayram, M.-A. Belabbas, T. Başar - arXiv preprint arXiv:2311.04455, 2023'

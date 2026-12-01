@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/2024-10-29-age_of_coded
 # excerpt: ''
 date: 2024-10-29
-venue: '(Under review)'
+venue: 'IEEE Transactions on Communications'
 paperurl: 'https://ieeexplore.ieee.org/document/11106450'
 citation: 'E. Bayram, M. Bastopcu, M. -A. Belabbas and T. Başar, "Age of Coded Updates In Gossip Networks Under Memory and Memoryless Schemes," in IEEE Transactions on Communications, 2025'
 ---

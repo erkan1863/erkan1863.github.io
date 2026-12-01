@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Erkan Bayram"
 title_separator          : "-"
 name                     : &name "Erkan Bayram"
-description              : &description "personal description"
+description              : &description "Personal page of Erkan Bayram"
 url                      : https://erkan1863.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "erkan1863/erkan1863.github.io"
@@ -24,9 +24,9 @@ author:
   avatar           : "ebayram2.jpg"
   name             : "Erkan Bayram"
   pronouns         : # example: "she/her"  
-  bio              : "Ph.D. Candidate at UIUC ECE"
-  location         : "Urbana, IL, 61801"
-  employer         : "University of Illinois Urbana-Champaign"
+  bio              : "Senior Machine Learning Engineer at Analog Devices"
+  location         : 
+  employer         : "Analog Devices, Lorenz Labs"
   uri              : # URL
   email            : "ebayram2@illinois.edu" 
 
