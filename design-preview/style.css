@@ -96,3 +96,8 @@ footer { color: var(--muted); font-size: 14px; padding: 28px 0 40px; border-top:
   ul.news li { grid-template-columns: 1fr; gap: 0; }
   header.top { position: static; }
 }
+
+.logo { display: inline-flex; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; height: 46px; margin-bottom: 6px; }
+.logo img { height: 28px; width: auto; max-width: 100%; }
+.job .logo { display: flex; width: fit-content; max-width: 100%; }
+.logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; padding: 22px 0 16px; border-bottom: 1px solid var(--line); }
