@@ -247,7 +247,8 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: detail
+      nav: publications
       author_profile: true
       share: true
       comments: true
@@ -256,7 +257,8 @@ defaults:
       path: ""
       type: portfolio
     values:
-      layout: single
+      layout: detail
+      nav: projects
       author_profile: true
       share: true
       comment: true

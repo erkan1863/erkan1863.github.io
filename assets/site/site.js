@@ -17,7 +17,7 @@
       c.setAttribute("aria-pressed", String(c === chip));
     });
     document.querySelectorAll(".pub").forEach(function (p) {
-      p.hidden = topic !== "all" && p.dataset.topic !== topic;
+      p.hidden = topic !== "all" && p.dataset.topic.split(" ").indexOf(topic) < 0;
     });
     document.querySelectorAll(".year-group").forEach(function (g) {
       g.hidden = !g.querySelector(".pub:not([hidden])");

@@ -8,8 +8,8 @@
   <link rel="alternate" type="application/atom+xml" href="{{ base_path }}/feed.xml" title="{{ site.title }} Feed">
   <link rel="shortcut icon" href="{{ '/images/favicon.ico' | relative_url }}">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/site/style.css' | relative_url }}">
-  <script src="{{ '/assets/site/site.js' | relative_url }}"></script>
+  <link rel="stylesheet" href="{{ '/assets/site/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script src="{{ '/assets/site/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   {% include analytics.html %}
 </head>
 <body>
